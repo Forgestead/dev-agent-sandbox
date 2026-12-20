@@ -1,6 +1,6 @@
 // 문자열 도우미
 function greet(name) {
-  return 'Hello, ' + name;
+  return 'Hi, ' + name;
 }
 
 function shout(text) {
