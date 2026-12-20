@@ -11,8 +11,12 @@ function div(a, b) {
   return a / b;
 }
 
+function mod(a, b) {
+  return a % b;
+}
+
 function mul(a, b) {
   return a * b;
 }
 
-module.exports = { add, sub, mul, div };
+module.exports = { add, sub, mul, mod, div };
